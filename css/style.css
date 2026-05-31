@@ -1,0 +1,147 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  font-family: "Outfit", sans-serif;
+}
+
+.top-menu{
+   background-color:#0264d5;
+color: white;
+
+}
+
+.logo{
+  width: 100px;
+}
+
+.header-text{
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.p-text{
+  
+  font-weight: 300;
+}
+
+.g20logo{
+  width: 100px;
+}
+
+.navbar{
+  background-color: #0264d5;
+}
+
+.anaunce {
+  background-color: #0264d5;
+  color: white;
+  
+}
+
+.slide11{
+  font-size: 16px;
+  font-weight: 300;
+
+}
+
+.card-items12 img{
+  height: 200px;
+  width: 100%;
+}
+
+.second-card img{
+ height: 250px;
+ width: 287px;
+}
+
+.third-item img{
+  height: 220px;
+  width: 292px;
+}
+
+.third-item a{
+  text-decoration: none;
+}
+
+.cardyfy h5{
+  font-weight: 600;
+  color: #0264d5;
+}
+
+ .event-card {
+      border: 1px solid #ddd;
+    }
+
+.left-box {
+      background-color: #f5f5f5;
+      text-align: center;
+      padding: 20px;
+    }
+
+.left-box i {
+      font-size: 40px;
+      color: #0d6efd;
+    }
+
+.date-text {
+      font-size: 28px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+  .right-box {
+      padding: 20px;
+    }
+
+.placement-bar i{
+  font-size: 45px;
+      color: white;
+      margin-left: 13px;
+}
+
+.placement-bar h6{
+  font-size: 25px;
+  font-weight: 500;
+  color: white;
+}
+
+.last-card img{
+  height: 200px;
+  width: 300px;
+}
+
+.text-size h6{
+  font-size: 20px;
+  font-weight: 500;
+  color: white;
+
+}
+
+.text-size p{
+  font-weight: 300;
+  color: white;
+}
+
+.final-list ul li a {
+  text-decoration: none;
+ color: white;
+ 
+
+}
+
+.final-list ul li{
+  list-style: none;
+}
+
+.final-list ul li a:hover{
+  color: red;
+}
+
+.element i:hover{ 
+  color: red;
+
+}
